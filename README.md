@@ -9,7 +9,7 @@ Here are some of the projects I have contributed to:
 - [sonic](https://github.com/SonicCloudOrg/sonic-client-web) - SONIC云真机前端样式调整 [MTSC 2022年最佳开源项目sonic]
 - [soniccloudorg](https://soniccloudorg.github.io/deploy/android-deploy.html) - SONIC官方接入文档编写 [MTSC 2022年最佳开源项目sonic]
 - [hmdriver2](https://github.com/codematrixer/hmdriver2) - About UI Automation Framework for HarmonyOS NEXT | 鸿蒙NEXT自动化框架
-- [cantools](https://github.com/cantools/cantools) - CAN bus tools | 常高频使用于汽车/机器人间的实时通信
+- [cantools](https://github.com/cantools/cantools) - CAN bus tools | Can协议常高频使用于汽车/机器人内部控制器间的实时通信
 
 
 
